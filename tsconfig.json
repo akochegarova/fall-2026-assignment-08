@@ -1,6 +1,7 @@
 {
   "$schema": "https://www.schemastore.org/tsconfig",
   "compilerOptions": {
+    "rootDir": ".",
     "lib": ["es2024"],
     "module": "nodenext",
     "target": "es2024",
